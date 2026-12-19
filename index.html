@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Day I Met Wanjis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="movie">
+    <header>
+      <span class="tag">A LOVE STORY BY ERIC</span>
+      <button id="soundBtn" class="sound" type="button">♫ Sound: On</button>
+    </header>
+    <div class="progress"><div id="progressFill"></div></div>
+
+    <section class="stage">
+      <div class="moon"></div>
+      <img class="movie-gif" src="images/wanjis-movie.gif" alt="Animated romantic scenes of Eric and Wanjis">
+      <div class="scene-art" aria-hidden="true">
+        <div class="heart heart-one">♥</div><div class="heart heart-two">♥</div>
+        <div class="couple">
+          <div class="person eric"><div class="head">😊</div><div class="body"></div><span>ERIC</span></div>
+          <div class="person wanjis"><div class="head">😊</div><div class="body"></div><span>WANJIS</span></div>
+        </div>
+        <div class="ground"></div>
+      </div>
+      <div class="story">
+        <p id="sceneNumber">CHAPTER 1</p>
+        <h1 id="sceneTitle">The Day I Met Wanjis</h1>
+        <p id="sceneText">Some beautiful stories begin when we least expect them...</p>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="backBtn" type="button" class="secondary">← Back</button>
+      <button id="nextBtn" type="button" class="primary">Start our story ♥</button>
+    </div>
+    <div id="endingChoices" class="ending hidden">
+      <p>Wanjis, when are you coming back to my house to cook chapati again? 😍</p>
+      <button class="answer" type="button">Very soon, Eric! ❤️</button>
+      <button class="answer" type="button">Only if you help me! 😂</button>
+      <p id="answerText" aria-live="polite"></p>
+    </div>
+    <footer>Made with love by Eric <span>♥</span></footer>
+  </main>
+
+  <audio id="backgroundMusic" src="music/romantic-background.mp3" loop preload="none"></audio>
+  <audio id="specialSong" src="music/romantic-background.mp3" preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
